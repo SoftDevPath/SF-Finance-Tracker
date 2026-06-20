@@ -30,22 +30,9 @@ export default function SignupPage() {
   }
 
   return (
-    <div style={{
-      minHeight: '100vh',
-      display: 'flex',
-      background: 'radial-gradient(ellipse at 75% 10%, rgba(251,191,36,0.07) 0%, transparent 50%), radial-gradient(ellipse at 20% 90%, rgba(96,165,250,0.05) 0%, transparent 50%), #0a0c10',
-      fontFamily: "'Inter', -apple-system, sans-serif",
-    }}>
+    <div className="auth-split-layout" style={{ fontFamily: "'Inter', -apple-system, sans-serif" }}>
       {/* LEFT PANEL — Plan Teaser */}
-      <div style={{
-        flex: 1,
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'center',
-        padding: '48px 56px',
-        borderRight: '1px solid rgba(255,255,255,0.06)',
-        maxWidth: '520px',
-      }}>
+      <div className="auth-teaser-panel">
         <Link href="/pricing" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', textDecoration: 'none', marginBottom: '48px' }}>
           <div style={{
             width: '38px', height: '38px', background: 'linear-gradient(135deg,#f59e0b,#fbbf24)',
@@ -91,13 +78,7 @@ export default function SignupPage() {
       </div>
 
       {/* RIGHT PANEL — Signup Form */}
-      <div style={{
-        flex: 1,
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        padding: '48px 24px',
-      }}>
+      <div className="auth-form-panel">
         <div style={{ width: '100%', maxWidth: '400px' }}>
           {/* Confirmation State */}
           {confirmed ? (

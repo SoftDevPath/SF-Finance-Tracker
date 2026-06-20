@@ -101,14 +101,14 @@ export default function PricingPage() {
         backgroundColor: 'rgba(10,12,16,0.85)',
         position: 'sticky', top: 0, zIndex: 50,
       }}>
-        <div style={{ maxWidth: '1180px', margin: '0 auto', padding: '16px 24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div className="pricing-nav-container">
           <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
             <div style={{
               width: '34px', height: '34px', background: 'linear-gradient(135deg,#f59e0b,#fbbf24)',
               borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center',
               fontWeight: 900, fontSize: '13px', color: '#000', boxShadow: '0 0 16px rgba(251,191,36,0.3)'
             }}>FC</div>
-            <span style={{ fontSize: '16px', fontWeight: 800, color: '#fff' }}>FinCon ERP</span>
+            <span className="pricing-logo-text" style={{ fontSize: '16px', fontWeight: 800, color: '#fff' }}>FinCon ERP</span>
           </Link>
           <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
             <Link href="/login" style={{ fontSize: '13px', fontWeight: 600, color: 'var(--slate-300)', padding: '8px 16px', borderRadius: '8px', textDecoration: 'none' }}
